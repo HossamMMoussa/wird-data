@@ -14,3 +14,8 @@
 
 المصدر: مكتبة Quranic Universal Library (QUL) من Tarteel — https://qul.tarteel.ai
 الحقوق لأصحابها، والنصوص منشورة هنا للقراءة داخل التطبيق.
+
+## خطوط مصحف المدينة (`fonts/qcf2/p<رقم الصفحة>.ttf`)
+
+خطوط QPC V2 من مجمع الملك فهد لطباعة المصحف الشريف (طبعة ١٤٢١هـ، خط عثمان طه): خط لكل صفحة من الـ٦٠٤.
+المصدر: مكتبة QUL — https://qul.tarteel.ai/resources/font/249
