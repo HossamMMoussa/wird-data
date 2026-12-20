@@ -67,3 +67,18 @@ Source: https://storyweaver.org.in . Licence: Creative Commons BY 4.0. Changes: 
 | 229647 | رِحْلَةُ سَفَرٍ | Rohini Kejriwal | Sahitya Rani | Reem Hazi | Pratham Books |
 | 235891 | ماذا سأكون اليوم؟ | Varsha Seshan | Sandhya Prabhat | Faten Ashour | Pratham Books |
 | 227258 | مَاذَا لَوْ؟ | Hari Kumar Nair | Hari Kumar Nair | Dana Thabet | Pratham Books |
+| 228718 | يَوْمُ الْحِلَاقَةِ السَّنَوِيُّ | Rohini Nilekani | Angie & Upesh | Saida Afef Gardabbou | Pratham Books |
+| 235206 | عُشٌّ مُمَيَّزٌ | Kavita Singh | Partho Sengupta | Maryam Sewify | Room to Read |
+| 234402 | مُغَامَرَةُ السَّمَكَةِ لَطِيفَةَ | Nguon Sakal | Seng Visal | أبوالحجاج بشير Abolhajjaj Bashir | Room to Read |
+| 225104 | الْقِرْدَةُ وَالتِّمْسَاحُ | Mulualem Daba | Abraham Muzee | Nadya alnaimi | African Storybook Initiative |
+| 229925 | سَمَكَتِي، لَا، سَمَكَتِي | Suraj J Menon | Soumya Menon | Reeman Bustami | Pratham Books |
+| 230160 | دَرَّاجَةُ أََمَل الْهَوَائِيَّةُ | Sowmya Rajendran | Kabini Amin | Ikhlas Ahmed | Pratham Books |
+| 232577 | سِرُّ الْفَقَاقِيعِ الْغَامِضَةِ | Murari Jha | Suvidha Mistry | أبوالحجاج بشير Abolhajjaj Bashir | Room to Read |
+| 256709 | يُمْكِنُنِي صُنْعُ الْأَشْيَاءِ | Mini Shrinivasan | Tanvee Nabar | Eman Enaizat | Pratham Books |
+| 235753 | لُعْبَةُ الرَّسْمِ | Anitha Murthy | Ajanta Guhathakurta | Sarah Abuhejleh | Pratham Books |
+| 230229 | مِظَلَّةٌ مِنْ أَجْلِ دَارِين | Shabnam Minwalla | Malvika Tewari | Hanouf Al Buainain | Pratham Books |
+| 225450 | صَدِيقَتِي الْعَزِيزَةُ | Anupa Lal | Suvidha Mistry | ghina al kudsi | Pratham Books |
+| 227897 | أُرِيدُ هَذَا الشَّيْءَ | Mala Kumar | Soumya Menon | Manar Ahmed | Pratham Books |
+| 225439 | الصَّبَّاغَانِ الصَّغِيرَانِ | Cheryl Rao | Tanvi Bhat | ghina al kudsi | Pratham Books |
+| 245334 | مُغَامَرَةُ غُومْ-غُومْ الْمُمْتِعَةُ | Aparna Kapur | ROSH | Yasmeen Aboujabal | Pratham Books |
+| 228304 | يَوْمٌ بِلَا ابْتِسَامَاتٍ | Cheryl Rao | Saurabh Pandey | Hamyan Al-Naemi | Pratham Books |
